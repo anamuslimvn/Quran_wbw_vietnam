@@ -1,17 +1,17 @@
 {
-  "112:1:1": {"arabic": "قُلۡ", "en": "Say", "vi": "Ngươi hãy nói"},
+  "112:1:1": {"arabic": "قُلۡ", "en": "Say", "vi": "Ngươi hãy nói:"},
   "112:1:2": {"arabic": "هُوَ", "en": "He", "vi": "Ngài là"},
-  "112:1:3": {"arabic": "ٱللَّهُ", "en": "(is) Allah", "vi": "Allah"},
-  "112:1:4": {"arabic": "أَحَدٌ", "en": "the One", "vi": "Đấng Duy Nhất"},
+  "112:1:3": {"arabic": "ٱللَّهُ", "en": "(is) Allah", "vi": "Allah,"},
+  "112:1:4": {"arabic": "أَحَدٌ", "en": "the One", "vi": "Đấng Duy Nhất;"},
   "112:2:1": {"arabic": "ٱللَّهُ", "en": "Allah", "vi": "Allah"},
-  "112:2:2": {"arabic": "ٱلصَّمَدُ", "en": "the Eternal, the Absolute", "vi": "là Đấng Tự Hữu"},
+  "112:2:2": {"arabic": "ٱلصَّمَدُ", "en": "the Eternal, the Absolute", "vi": "là Đấng Tự Hữu;"},
   "112:3:1": {"arabic": "لَمۡ", "en": "Not", "vi": "Ngài không"},
   "112:3:2": {"arabic": "يَلِدۡ", "en": "He begets", "vi": "sinh ra ai"},
   "112:3:3": {"arabic": "وَلَمۡ", "en": "and not", "vi": "và cũng không"},
-  "112:3:4": {"arabic": "يُولَدۡ", "en": "He is begotten", "vi": "do ai sinh ra"},
+  "112:3:4": {"arabic": "يُولَدۡ", "en": "He is begotten", "vi": "do ai sinh ra;"},
   "112:4:1": {"arabic": "وَلَمۡ", "en": "And not", "vi": "Và không"},
   "112:4:2": {"arabic": "يَكُن", "en": "is", "vi": "có"},
-  "112:4:3": {"arabic": "لَّهُۥ", "en": "for Him", "vi": "một ai"},
-  "112:4:4": {"arabic": "كُفُوًا", "en": "equivalent", "vi": "có thể so sánh"},
-  "112:4:5": {"arabic": "أَحَدُۢ", "en": "any [one]", "vi": "cùng Ngài"}
+  "112:4:3": {"arabic": "لَّهُۥ", "en": "for Him", "vi": "cùng Ngài"},
+  "112:4:4": {"arabic": "كُفُوًا", "en": "equivalent", "vi": "sự so sánh/ngang bằng từ"},
+  "112:4:5": {"arabic": "أَحَدُۢ", "en": "any [one]", "vi": "bất kỳ một ai."}
 }
