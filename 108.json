@@ -1,12 +1,12 @@
 {
-  "108:1:1": {"arabic": "إِنَّآ", "en": "Indeed, We", "vi": "Quả thật"},
-  "108:1:2": {"arabic": "أَعۡطَيۡنَٰكَ", "en": "We have given you", "vi": "TA đã ban cho Ngươi"},
-  "108:1:3": {"arabic": "ٱلۡكَوۡثَرَ", "en": "Al-Kauthar", "vi": "sông Kawthar"},
-  "108:2:1": {"arabic": "فَصَلِّ", "en": "So pray", "vi": "Vì vậy Ngươi hãy"},
+  "108:1:1": {"arabic": "إِنَّآ", "en": "Indeed, We", "vi": "Quả thật, TA"},
+  "108:1:2": {"arabic": "أَعۡطَيۡنَٰكَ", "en": "We have given you", "vi": "đã ban cho Ngươi"},
+  "108:1:3": {"arabic": "ٱلۡكَوۡثَرَ", "en": "Al-Kauthar", "vi": "dòng sông Kawthar,"},
+  "108:2:1": {"arabic": "فَصَلِّ", "en": "So pray", "vi": "Vì vậy, Ngươi hãy dâng lễ nguyện Salah"},
   "108:2:2": {"arabic": "لِرَبِّكَ", "en": "to your Lord", "vi": "hướng về Thượng Đế của Ngươi"},
-  "108:2:3": {"arabic": "وَٱنۡحَرۡ", "en": "and sacrifice", "vi": "mà dâng lễ nguyện Salah và giết tế"},
-  "108:3:1": {"arabic": "إِنَّ", "en": "Indeed", "vi": "Quả thật"},
+  "108:2:3": {"arabic": "وَٱنۡحَرۡ", "en": "and sacrifice", "vi": "và giết tế."},
+  "108:3:1": {"arabic": "إِنَّ", "en": "Indeed", "vi": "Quả thật,"},
   "108:3:2": {"arabic": "شَانِئَكَ", "en": "your enemy", "vi": "chỉ kẻ thù của Ngươi"},
   "108:3:3": {"arabic": "هُوَ", "en": "he (is)", "vi": "mới thực sự"},
-  "108:3:4": {"arabic": "ٱلۡأَبۡتَرُ", "en": "the one cut off", "vi": "bị cắt đứt hết mọi hy vọng"}
+  "108:3:4": {"arabic": "ٱلۡأَبۡتَرُ", "en": "the one cut off", "vi": "bị cắt đứt hết mọi hy vọng."}
 }
